@@ -8,4 +8,3 @@ All suggestions and contributions welcome !!
 
 We put the basic code out. This currently covers just users, depts, orgs. We will keep expanding the scope to make it more useful.
 
-We know that Liferay team itself was trying something but we think our approach is slightly more comprehensive and we are also more focused on elasticsearch with Liferay.
