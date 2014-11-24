@@ -14,6 +14,9 @@
 * Remove solr-web plugin if deployed.
 * Copy the elasticray plugin war file to deploy directory of Liferay.
 
+[Detailed Steps Here](https://github.com/R-Knowsys/elasticray/wiki/Quick-Install)
+
+
 ## Verifying Installations
 
 * Place the search portlet in home page and click on 'search' based on keyword 'liferay'.
