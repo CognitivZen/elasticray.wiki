@@ -1,4 +1,4 @@
-[About]
-[How To]
-[Quick Install]
-[FAQs]
+[[About]]
+[[How To]]
+[[Quick Install]]
+[[FAQs]]
