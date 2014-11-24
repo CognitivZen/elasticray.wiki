@@ -1,10 +1,9 @@
-Welcome to the elasticray wiki!
-
-We are building a elasticsearch plugin for Liferay. We will try and give some kibana graphs and see what we can do with logstash. Idea is to see if we can seamlessly integrate (bake in?) ELK stack into Liferay.
+### This app provides integration with Elasticsearch, the popular open source search server based on Apache Lucene
 
 All suggestions and contributions welcome !!
 
-[About us](www.rknowsys.com)
+[About us](http://www.rknowsys.com)
 
-We put the basic code out. This currently covers just users, depts, orgs. We will keep expanding the scope to make it more useful.
+We have released a completely stable version. [Click here](https://github.com/R-Knowsys/elasticray/releases/download/v1.0/elasticsearch-web-1.0.0.0.war) to download.
 
+[Documentation](https://github.com/R-Knowsys/elasticray/wiki/Elasticray-v1.0)
