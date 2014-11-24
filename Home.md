@@ -1,13 +1,6 @@
 ![Elasticray](https://github.com/R-Knowsys/elasticray/blob/master/elasticray-logo.png)
 ### This app provides integration with Elasticsearch, the popular open source search server based on Apache Lucene
 
-* [How To](https://github.com/R-Knowsys/elasticray/wiki/Quick-Install)
-* [FAQ](https://github.com/R-Knowsys/elasticray/wiki/FAQ)
-* [Latest Release](https://github.com/R-Knowsys/elasticray/releases/download/v1.0/elasticsearch-web-1.0.0.0.war)
-* [More Documentation](https://github.com/R-Knowsys/elasticray/wiki/Elasticray-v1.0)
-* [About us](http://www.rknowsys.com)
-
-
 ## How do I get started?
 1. Ensure Liferay 6.2 running on Java 1.7 (Should work for Liferay 6.1 as long as Java version is 1.7).
 1. Install elasticsearch.
@@ -54,4 +47,4 @@ Elasticray is a combination of `Elastic`search and Life`ray`
 Elasticray 1.0 is completely stable.
 
 ## Who’s behind Elasticray?
-[R-Knowsys Technologies](www.rknowsys.com) - A boutique enterprise open source consulting company. www.rknowsys.com
+[R-Knowsys Technologies](http://www.rknowsys.com) - A boutique enterprise open source consulting company. 
