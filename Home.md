@@ -1,3 +1,4 @@
+![Elasticray](https://github.com/R-Knowsys/elasticray/blob/master/elasticray-logo.png)
 ### This app provides integration with Elasticsearch, the popular open source search server based on Apache Lucene
 
 All suggestions and contributions welcome !!
