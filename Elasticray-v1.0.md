@@ -1,5 +1,3 @@
-### This app provides integration with Elasticsearch, the popular open source search server based on Apache Lucene
-
 ## Prerequisites
 * Java 1.7
 * Liferay 6.1/ Liferay 6.2
