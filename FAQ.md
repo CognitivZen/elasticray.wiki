@@ -44,4 +44,4 @@ Elasticray is a combination of `Elastic`search and Life`ray`
 Elasticray 1.0 is completely stable.
 
 ## Who’s behind Elasticray?
-[R-Knowsys Technologies](www.rknowsys.com) - A boutique enterprise open source consulting company. www.rknowsys.com
+[R-Knowsys Technologies](http://www.rknowsys.com) - A boutique enterprise open source consulting company. 
