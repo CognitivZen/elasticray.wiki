@@ -21,15 +21,15 @@
 1. Liferay 6.2 CE GA2 (Java 1.7)
 
 ## What Liferay versions can I use with Elasticray?
-Liferay 6.1 and Liferay 6.2 but mandatory Java 1.7 is required
+Liferay 6.1 and Liferay 6.2 (both CE and EE) but mandatory requirement is Java 1.7 
 
 ## What DB engines can I use with elasticray ?
-elasticray has been tested for Liferay + Elasticsearch + Mysql
-It should work with any DB supported by Liferay - Oracle, Postgres. We have not tested with these DBs
+elasticray has been tested for Tomcat + Liferay + Elasticsearch + Mysql
+It should work with any DB supported by Liferay - Oracle, Postgres. (The plugin uses Liferay DB connections) We have not tested with these DBs and will appreciate feedback from anyone attempting with Oracle, Postgres or other DBs.
 
 ## What Elasticsearch versions should I use with Elastciray?
-Elasticsearch 1.4.0,
-(Also tested with elasticsearch 1.3.2)
+Elasticsearch 1.4.0 is recommended.
+(Also tested that it works well with elasticsearch 1.3.2)
 
 ## Should I use the release version or download code from github?
 Please use releases for production. [Elasticray v1.0](https://github.com/R-Knowsys/elasticray/releases/download/v1.0/elasticsearch-web-1.0.0.0.war)
