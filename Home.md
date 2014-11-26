@@ -12,7 +12,7 @@
  `elasticsearch.portNumber=9300`
  `elasticsearch.cluster.name=elasticsearch`
 1. Restart liferay
-1. Deploy elasticray (download from here) in your Liferay installation. 
+1. Deploy [elasticray war](https://github.com/R-Knowsys/elasticray/releases/download/v1.1/elasticray-web-1.1.0.0.war) in your Liferay installation. 
 1. Do a "Reindex all search indexes" on from control panel -> Server Administration
 
 ## What are Elasticray’s prerequisites?
@@ -44,7 +44,7 @@ Elasticsearch has substantial performance improvements over SOLR. (links from ne
 Elasticray is a combination of `Elastic`search and Life`ray`
 
 ## Is Elasticray stable?
-Elasticray 1.0 is completely stable.
+[Elasticray v1.1](https://github.com/R-Knowsys/elasticray/releases/download/v1.1/elasticray-web-1.1.0.0.war) is completely stable.
 
 ## Who’s behind Elasticray?
 [R-Knowsys Technologies](http://www.rknowsys.com) - A boutique enterprise open source consulting company. 
