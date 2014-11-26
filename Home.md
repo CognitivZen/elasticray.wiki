@@ -32,8 +32,8 @@ Elasticsearch 1.4.0 is recommended.
 (Also tested that it works well with elasticsearch 1.3.2)
 
 ## Should I use the release version or download code from github?
-Please use releases for production. [Elasticray v1.0](https://github.com/R-Knowsys/elasticray/releases/download/v1.0/elasticsearch-web-1.0.0.0.war)
-Code is for development purposes only. Download code if you want to read it and/or contribute. Code is not be used for production.
+Please use releases for production. [Elasticray v1.1](https://github.com/R-Knowsys/elasticray/releases/download/v1.1/elasticray-web-1.1.0.0.war)
+is the latest stable release. Code can be used for development purposes only. Download code if you want to read it and/or contribute.
 
 ## What is the use of Elasticray?
 Its the simplest way to replace SOLR/lucene with elasticsearch in a Liferay deployment.
