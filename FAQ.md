@@ -9,7 +9,7 @@
  `elasticsearch.portNumber=9300`
  `elasticsearch.cluster.name=elasticsearch`
 1. Restart liferay
-1. Deploy elasticray (download from here) in your Liferay installation. 
+1. Deploy [elasticray](https://github.com/R-Knowsys/elasticray/releases/download/v1.1/elasticray-web-1.1.0.0.war) in your Liferay installation. 
 1. Do a "Reindex all search indexes" on from control panel -> Server Administration
 
 ## What are Elasticray’s prerequisites?
@@ -24,12 +24,12 @@ Liferay 6.1 and Liferay 6.2 but mandatory Java 1.7 is required
 elasticray has been tested for Liferay + Elasticsearch + Mysql
 It should work with any DB supported by Liferay - Oracle, Postgres. We have not tested with these DBs
 
-## What Elasticsearch versions should I use with Elastciray?
+## What Elasticsearch versions should I use with Elasticray?
 Elasticsearch 1.4.0,
 (Also tested with elasticsearch 1.3.2)
 
 ## Should I use the release version or download code from github?
-Please use releases for production. [Elasticray v1.0](https://github.com/R-Knowsys/elasticray/releases/download/v1.0/elasticsearch-web-1.0.0.0.war)
+Please use releases for production. [Elasticray v1.0](https://github.com/R-Knowsys/elasticray/releases/download/v1.0/elasticsearch-web-1.0.0.0.war) or [Elasticray v1.0](https://github.com/R-Knowsys/elasticray/releases/download/v1.1/elasticray-web-1.1.0.0.war)
 Code is for development purposes only. Download code if you want to read it and/or contribute. Code is not be used for production.
 
 ## What is the use of Elasticray?
