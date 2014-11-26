@@ -10,7 +10,7 @@
 * Install Elasticsearch 1.4.0 (http://www.elasticsearch.org/download/)
 * Configure Elasticsearch server in the Liferay (modify portal-ext.properties)
 * Remove solr-web plugin if deployed.
-* Copy the elasticray plugin war file to deploy directory of Liferay.
+* Copy the [elasticray plugin war file](https://github.com/R-Knowsys/elasticray/releases/download/v1.0/elasticsearch-web-1.0.0.0.war) to deploy directory of Liferay.
 
 [Detailed Steps Here](https://github.com/R-Knowsys/elasticray/wiki/Quick-Install)
 
