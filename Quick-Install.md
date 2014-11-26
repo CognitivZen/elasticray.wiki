@@ -13,7 +13,7 @@ Add the following lines to the portal-ext.properties file which point to the cor
 If you have an existing solr-web plugin deployed, please undeploy it.
 
 ## Step 4 (Deploy the plugin)
-Copy the [elasticray plugin war file](https://github.com/R-Knowsys/elasticray/releases/download/v1.1/elasticray-web-1.1.0.0.war) to deploy directory of Liferay.
+Copy the elasticray plugin war file [v1.1](https://github.com/R-Knowsys/elasticray/releases/download/v1.1/elasticray-web-1.1.0.0.war) or [v1.0](https://github.com/R-Knowsys/elasticray/releases/download/v1.0/elasticsearch-web-1.0.0.0.war) to deploy directory of Liferay.
 
 ## Step 5
 Once the installation is done, do a "Reindex all search indexes" from control panel -> Server Administration
