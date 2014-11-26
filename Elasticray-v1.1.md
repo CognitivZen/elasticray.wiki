@@ -1,0 +1,1 @@
+https://github.com/R-Knowsys/elasticray/releases/download/v1.1/elasticray-web-1.1.0.0.war
