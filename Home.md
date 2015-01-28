@@ -4,7 +4,7 @@
 ## How do I get started?
 1. Ensure Liferay 6.2 running on Java 1.7 (Should work for Liferay 6.1 as long as Java version is 1.7).
 1. Install elasticsearch.
-1. Download Elasticsearch 1.4.0 at http://www.elasticsearch.org/download/
+1. Download Elasticsearch 1.4.0 at http://www.elasticsearch.org/downloads/1-4-0/
 1. Start the elasticsearch server. (Go to elasticsearch-1.4.0 bin directory and double click on elasticsearch.bat windows batch file). 
 1. Configure elasticsearch for Liferay
 1. Add the following lines to the portal-ext.properties file which point to the correct ip address and port of elasticsearch server.
@@ -12,7 +12,7 @@
  `elasticsearch.portNumber=9300`
  `elasticsearch.cluster.name=elasticsearch`
 1. Restart liferay
-1. Deploy [elasticray war](https://github.com/R-Knowsys/elasticray/releases/download/v1.1/elasticray-web-1.1.0.0.war) in your Liferay installation. 
+1. Deploy [elasticray war](https://github.com/R-Knowsys/elasticray/releases/download/v1.2/elasticray-web-1.2.0.0.war) in your Liferay installation. 
 1. Do a "Reindex all search indexes" on from control panel -> Server Administration
 
 ## What are Elasticray’s prerequisites?
@@ -32,7 +32,7 @@ Elasticsearch 1.4.0 is recommended.
 (Also tested that it works well with elasticsearch 1.3.2)
 
 ## Should I use the release version or download code from github?
-Please use releases for production. [Elasticray v1.1](https://github.com/R-Knowsys/elasticray/releases/download/v1.1/elasticray-web-1.1.0.0.war)
+Please use releases for production. [Elasticray v1.2](https://github.com/R-Knowsys/elasticray/releases/download/v1.2/elasticray-web-1.2.0.0.war)
 is the latest stable release. Code can be used for development purposes only. Download code if you want to read it and/or contribute.
 
 ## What is the use of Elasticray?
@@ -44,7 +44,7 @@ Elasticsearch has substantial performance improvements over SOLR. (links from ne
 Elasticray is a combination of `Elastic`search and Life`ray`
 
 ## Is Elasticray stable?
-[Elasticray v1.1](https://github.com/R-Knowsys/elasticray/releases/download/v1.1/elasticray-web-1.1.0.0.war) is completely stable.
+[Elasticray v1.1](https://github.com/R-Knowsys/elasticray/releases/download/v1.2/elasticray-web-1.2.0.0.war) is completely stable.
 
 ## Who’s behind Elasticray?
 [R-Knowsys Technologies](http://www.rknowsys.com) - A boutique enterprise open source consulting company. 
