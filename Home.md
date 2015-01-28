@@ -44,7 +44,7 @@ Elasticsearch has substantial performance improvements over SOLR. (links from ne
 Elasticray is a combination of `Elastic`search and Life`ray`
 
 ## Is Elasticray stable?
-[Elasticray v1.1](https://github.com/R-Knowsys/elasticray/releases/download/v1.2/elasticray-web-1.2.0.0.war) is completely stable.
+[Elasticray v1.2](https://github.com/R-Knowsys/elasticray/releases/download/v1.2/elasticray-web-1.2.0.0.war) is completely stable.
 
 ## Who’s behind Elasticray?
 [R-Knowsys Technologies](http://www.rknowsys.com) - A boutique enterprise open source consulting company. 
