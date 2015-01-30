@@ -1,12 +1,12 @@
 ## Prerequisites
 * Java 1.7
-* Liferay 6.1/ Liferay 6.2
+* Liferay 6.1 CE / Liferay 6.2 CE & EE
 * Elasticsearch 1.4.0
 
 ## Deploying the plugin
 
 ### Quick steps
-* Ensure Liferay 6.1/ Liferay 6.2 and Java 1.7 software is installed in your machine.
+* Ensure Liferay 6.1 CE / Liferay 6.2 CE & EE and Java 1.7 software is installed in your machine.
 * Install Elasticsearch 1.4.0 (http://www.elasticsearch.org/downloads/1-4-0/)
 * Configure Elasticsearch server in the Liferay (modify portal-ext.properties)
 * Remove solr-web plugin if deployed.
