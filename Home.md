@@ -32,7 +32,7 @@ Elasticsearch 1.4.0 is recommended.
 (Also tested that it works well with elasticsearch 1.3.2)
 
 ## Should I use the release version or download code from github?
-Please use releases for production. [Elasticray v1.2](https://github.com/R-Knowsys/elasticray/releases/download/v1.2/elasticray-web-1.2.0.0.war)
+Please use releases for production. [Elasticray v1.3](https://github.com/R-Knowsys/elasticray/releases/download/v1.3/elasticray-web-1.3.0.0.war)
 is the latest stable release. Code can be used for development purposes only. Download code if you want to read it and/or contribute.
 
 ## What is the use of Elasticray?
@@ -44,7 +44,7 @@ Elasticsearch has substantial performance improvements over SOLR. (links from ne
 Elasticray is a combination of `Elastic`search and Life`ray`
 
 ## Is Elasticray stable?
-[Elasticray v1.2](https://github.com/R-Knowsys/elasticray/releases/download/v1.2/elasticray-web-1.2.0.0.war) is completely stable.
+[Elasticray v1.3](https://github.com/R-Knowsys/elasticray/releases/download/v1.3/elasticray-web-1.3.0.0.war) is completely stable.
 
 ## Who’s behind Elasticray?
 [R-Knowsys Technologies](http://www.rknowsys.com) - A boutique enterprise open source consulting company. 
