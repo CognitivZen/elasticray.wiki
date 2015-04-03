@@ -13,7 +13,7 @@ elasticsearch.portNumber=9300
 elasticsearch.cluster.name=elasticsearch   
 elasticsearch.index.name=liferay_es   
 1. Restart liferay
-1. Deploy [elasticray war]https://github.com/R-Knowsys/elasticray/releases/download/v1.3/elasticray-web-1.3.0.0.war) in your Liferay installation. 
+1. Deploy [elasticray war](https://github.com/R-Knowsys/elasticray/releases/download/v1.3/elasticray-web-1.3.0.0.war) in your Liferay installation. 
 1. Do a "Reindex all search indexes" on from control panel -> Server Administration
 
 ## What are Elasticray’s prerequisites?
