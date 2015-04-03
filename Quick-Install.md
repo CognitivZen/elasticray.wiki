@@ -4,11 +4,10 @@
 1. Double click elasticsearch.bat (if in windows) from ES_INSTALL_DIR/bin
 
 ## Step 2 (Configuring Elasticsearch server in the Liferay)
-Add the following lines to the portal-ext.properties file which point to the correct ip address and port of Elasticsearch server. If you want a cluster of Elastic search server addresses you can have comma separated list(since v1.3).
+Add the following lines to the portal-ext.properties file which point to the correct ip address and port of Elasticsearch server. If you want a cluster of Elastic search server addresses you can have comma separated list(since v1.3). The index name also can be specified(since v1.3)
 elasticsearch.serverIP=127.0.0.1   
 elasticsearch.portNumber=9300  
 elasticsearch.cluster.name=elasticsearch   
-##since version v1.3
 elasticsearch.index.name=liferay_es   
 
 ## Step 3
