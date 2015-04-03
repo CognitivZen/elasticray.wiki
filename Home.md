@@ -7,7 +7,7 @@
 1. Download Elasticsearch 1.4.0 at http://www.elasticsearch.org/downloads/1-4-0/
 1. Start the elasticsearch server. (Go to elasticsearch-1.4.0 bin directory and double click on elasticsearch.bat windows batch file). 
 1. Configure elasticsearch for Liferay  
-1.Add the following lines to the portal-ext.properties file which point to the correct ip address and port of Elasticsearch server. If you want a cluster of Elastic search server addresses you can have comma separated list(since v1.3). The index name also can be specified(since v1.3). Please make sure that index name only starts with "liferay_"  since the generic ES mapping template should work.
+Add the following lines to the portal-ext.properties file which point to the correct ip address and port of Elasticsearch server. If you want a cluster of Elastic search server addresses you can have comma separated list(since v1.3). The index name also can be specified(since v1.3). Please make sure that index name only starts with "liferay_"  since the generic ES mapping template should work.
 elasticsearch.serverIP=127.0.0.1   
 elasticsearch.portNumber=9300  
 elasticsearch.cluster.name=elasticsearch   
