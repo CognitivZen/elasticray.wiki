@@ -5,7 +5,7 @@
 
 ## Step 2 (Configuring Elasticsearch server in the Liferay)
 Add the following lines to the portal-ext.properties file which point to the correct ip address and port of Elasticsearch server.  
-elasticsearch.serverIP=127.0.0.1 
+elasticsearch.serverIP=127.0.0.1   
 elasticsearch.portNumber=9300  
 elasticsearch.cluster.name=elasticsearch 
 
