@@ -8,10 +8,13 @@
 1. Start the elasticsearch server. (Go to elasticsearch-1.4.0 bin directory and double click on elasticsearch.bat windows batch file). 
 1. Configure elasticsearch for Liferay  
 Add the following lines to the portal-ext.properties file which point to the correct ip address and port of Elasticsearch server. If you want a cluster of Elastic search server addresses you can have comma separated list(since v1.3). The index name also can be specified(since v1.3). Please make sure that index name only starts with "liferay_"  since the generic ES mapping template should work.
+
+
 elasticsearch.serverIP=127.0.0.1   
 elasticsearch.portNumber=9300  
 elasticsearch.cluster.name=elasticsearch   
 elasticsearch.index.name=liferay_es   
+
 1. Restart liferay
 1. Deploy [elasticray war](https://github.com/R-Knowsys/elasticray/releases/download/v1.3/elasticray-web-1.3.0.0.war) in your Liferay installation. 
 1. Do a "Reindex all search indexes" on from control panel -> Server Administration
